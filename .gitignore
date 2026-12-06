@@ -1,0 +1,7 @@
+data/
+dist/
+build/
+__pycache__/
+*.pyc
+xray
+xray.exe
