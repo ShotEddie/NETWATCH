@@ -1,4 +1,4 @@
-# ConfigHub
+# NETWATCH
 
 [فارسی](README.fa.md)
 
