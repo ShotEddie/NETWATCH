@@ -2,6 +2,8 @@
 
 [فارسی](README.fa.md)
 
+<img width="1388" height="657" alt="Screenshot 2026-12-06 113036" src="https://github.com/user-attachments/assets/b508f099-ce5e-4b60-839e-44bfbdcaf09e" />
+
 A self-hosted panel that collects proxy configs and subscriptions from several sources and serves them to your users as a single subscription link.
 
 ## Features
