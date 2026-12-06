@@ -4,6 +4,8 @@
 
 یک پنل self-hosted که کانفیگ‌ها و اشتراک‌های پروکسی را از چند منبع جمع می‌کند و همه را در قالب یک لینک اشتراک به کاربران می‌دهد.
 
+<img width="1388" height="657" alt="Screenshot 2026-12-06 113036" src="https://github.com/user-attachments/assets/b508f099-ce5e-4b60-839e-44bfbdcaf09e" />
+
 ## امکانات
 
 - ورودی: لینک اشتراک، لینک `happ://`، لینک کانفیگ، متن base64، JSON (Xray / sing-box) و YAML کلش
